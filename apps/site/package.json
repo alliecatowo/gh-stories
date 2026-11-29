@@ -20,10 +20,10 @@
     "astro": "7.4.13",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.76.0",
+    "lucide-react": "^1.81.0",
     "react": "^19",
     "react-dom": "^19",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
