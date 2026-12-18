@@ -9,7 +9,7 @@
 # and nothing else, running as a non-root user with no shell.
 
 # ---------------------------------------------------------------- build stage
-FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm AS build
 
 ARG TARGETOS
 ARG TARGETARCH
