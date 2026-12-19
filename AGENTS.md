@@ -24,7 +24,7 @@ wrappers above so versions and ordering stay pinned.
 
 ## Conventions
 
-- Go 1.26.8, gofmt clean, `go vet` clean. Touch Go? Run `mise run check`.
+- Go 1.26.12, gofmt clean, `go vet` clean. Touch Go? Run `mise run check`.
 - `packages/contracts/openapi.yaml` is the source of truth. Never hand-edit
   `packages/contracts/src/schema.ts` — regenerate it; `mise run check` fails on drift.
 - No test auth, no localhost URLs in shipped sources (`TestProductionIsolation`
