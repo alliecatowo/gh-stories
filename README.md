@@ -4,6 +4,7 @@
   <a href="https://github.com/alliecatowo/gh-stories/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/alliecatowo/gh-stories/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/alliecatowo/gh-stories/actions/workflows/security.yml"><img alt="Security" src="https://github.com/alliecatowo/gh-stories/actions/workflows/security.yml/badge.svg"></a>
   <a href="https://github.com/alliecatowo/gh-stories/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/alliecatowo/gh-stories"></a>
+  <a href="https://github.com/alliecatowo/homebrew-tap"><img alt="Homebrew" src="https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
